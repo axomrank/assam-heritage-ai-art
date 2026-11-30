@@ -2,7 +2,7 @@
 
 > Gallery of 58 AI-generated artworks of Assamese history, legends, culture and architecture, with comparison, tagging and review tools. All are labelled as interpretations.
 
-**[Live site](https://axomrank.com/assam-heritage-ai-art/)** · [Part of AxomRank](https://github.com/axomrank)
+**[Live site](https://art.axomrank.com/)** · [Part of AxomRank](https://github.com/axomrank)
 
 ## At a glance
 
